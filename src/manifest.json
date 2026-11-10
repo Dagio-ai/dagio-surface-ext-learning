@@ -1,0 +1,15 @@
+{
+  "id": "learning-lab",
+  "version": "0.1.0",
+  "title": "Learning Lab",
+  "description": "A small Surface Data extension for learning native layouts and Action Bars.",
+  "icon": "BookOpen",
+  "surfaceTypes": [],
+  "dataModule": {
+    "id": "learning-lab",
+    "version": "0.1.0",
+    "spaces": ["data"]
+  },
+  "permissions": ["data.read", "data.write"],
+  "settings": []
+}

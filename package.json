@@ -1,0 +1,26 @@
+{
+  "name": "@dagio-ai/surface-ext-learning",
+  "version": "0.1.0",
+  "type": "module",
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "exports": {
+    "./definition": "./src/definition.js",
+    "./server": "./src/server.js",
+    "./manifest": "./src/manifest.json",
+    "./runtime": "./src/runtime.json"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Dagio-ai/dagio-surface-ext-learning.git"
+  }
+}
