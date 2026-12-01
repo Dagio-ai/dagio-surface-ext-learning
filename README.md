@@ -1,5 +1,10 @@
 # Surface Learning Lab
 
+Optional source checkout for learning and extension-authoring work. Normal Desktop startup
+uses the exact Learning release already selected by Core; it does not clone this repository.
+See the [Desktop developer guide](https://github.com/Dagio-ai/dagio-surface-desktop/blob/development/docs/development.md)
+for required repositories and startup commands.
+
 This teaching extension contributes a native empty Data layout and a small Action Bar. Open
 `src/definition.js` first. The layout selects a Surface renderer, and the bar references a command by ID.
 Surface draws the controls and uses the same theme in either bar mode.
