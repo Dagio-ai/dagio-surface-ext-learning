@@ -1,8 +1,11 @@
 # Surface Learning Lab
 
+Dagio contributions use only `main`, locally and on GitHub. Do not create work, staging or
+backup branches. Source commits do not authorize package publication or deployment.
+
 Optional source checkout for learning and extension-authoring work. Normal Desktop startup
 uses the exact Learning release already selected by Core; it does not clone this repository.
-See the [Desktop developer guide](https://github.com/Dagio-ai/dagio-surface-desktop/blob/development/docs/development.md)
+See the [Desktop developer guide](https://github.com/Dagio-ai/dagio-surface-desktop/blob/main/docs/development.md)
 for required repositories and startup commands.
 
 This teaching extension contributes a native empty Data layout and a small Action Bar. Open
